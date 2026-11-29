@@ -1,43 +1,15 @@
-# Rust
-/target/
-**/*.rs.bk
-
-# IDE
+# Editor
 .idea/
 .vscode/
 *.swp
 *.swo
+*~
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-/release/
-/dist/
-*.exe
-*.dll
-*.so
-*.dylib
-*.apk
-*.aab
-/ale-my-eyes-android/
-/ale-my-eyes-android.zip
-/ale-my-eyes-android.tar.gz
-ale-gui/android/build/
-
-# Models
-models/downloaded/
-*.bin
-*.onnx
-*.gguf
-
-# Config
-config/config.json
-
-# Logs
+# Local scratch
 *.log
-
-# Temporary
 tmp/
 temp/
