@@ -2,15 +2,59 @@
 
 Ale, My Eyes!（AME）是开源的非营利辅助软件，借助无障碍接口和人工智能，帮助视障与肢体障碍的人使用电脑。
 
+本仓库是项目入口。桌面端和移动端源码已于 2026 年 7 月移出本代码树。无头服务位于其独立仓库中。每个组件自行负责其运行时和共享库的副本。Cargo 依赖保留在该仓库内。构建、测试和贡献说明位于你正在更改的仓库中。
+
+## 组件
+
+### [桌面与 CLI](https://github.com/Risaly-Noroki-Dev-Club/AME-Desktop-NG)
+
+使用 Python、C#、PowerShell、JS 和 CSS 构建的电脑端应用：语音、屏幕理解与已确认操作。工作区组件为 `ale-core`、`ale-gui`、`ale-cli` 和 `ale-modeld`。
+
+请从该仓库的 README 开始。
+
+### [Android 伴侣应用](https://github.com/Risaly-Noroki-Dev-Club/ale-my-eyes-mobile)
+
+Android 应用，在手机上采集语音并通过局域网发送到电脑。模型推理不在手机上运行。工作区 crate 为 `ale-core` 和 `ale-gui`。
+
+请从该仓库的 README 开始。架构与远程协议见其 `docs/` 目录。
+
+### [无头服务器](https://github.com/Risaly-Noroki-Dev-Club/ale-server)
+
+面向被操作电脑的服务：HTTP API、加密设备通道、屏幕捕获与受控自动化。运行于 Debian arm64，包括 Raspberry Pi。
+
+请从该仓库的 README 开始。维护中的文档包括：
+
+- [HTTP API](https://github.com/Risaly-Noroki-Dev-Club/ale-server/blob/master/docs/API.md)
+- [部署](https://github.com/Risaly-Noroki-Dev-Club/ale-server/blob/master/docs/DEPLOY.md)
+- [架构](https://github.com/Risaly-Noroki-Dev-Club/ale-server/blob/master/docs/ARCHITECTURE.md)
+
+`master` 是 `ale-server` 的默认分支。
+
+## 文档
+
+[docs/README.md](docs/README.md) 列出了当前文档所在位置。本仓库中的其他页面是指向这些文档的指针。
+
+## 贡献
+
+请在负责该变更的组件仓库中提交 issue 和 pull request。对本入口点的变更——落地页以及 `docs/` 中的指针——应提交到这里。
+
+## 许可证
+
+MIT。参见 [LICENSE](LICENSE)。
+
+---
+
+# Ale, My Eyes!
+
 Ale, My Eyes! (AME) is open-source nonprofit assistive software. It uses accessibility APIs and AI to help people with visual or physical disabilities use a computer.
 
 This repository is the project entry point. Desktop and mobile source left this tree in July 2026. The headless service lives in its own repository. Each component owns its runtime and its own copy of the shared library. Cargo dependencies stay inside that repository. Build, test, and contribution instructions are in the repository you are changing.
 
 ## Components
 
-### [Desktop and CLI](https://github.com/Risaly-Noroki-Dev-Club/ale-my-eyes-desktop)
+### [Desktop and CLI](https://github.com/Risaly-Noroki-Dev-Club/AME-Desktop-NG)
 
-Rust and Slint application for the computer: voice, screen understanding, and confirmed actions. Workspace crates are `ale-core`, `ale-gui`, `ale-cli`, and `ale-modeld`.
+Application for the computer built with Python, C#, PowerShell, JS, and CSS: voice, screen understanding, and confirmed actions. Workspace components are `ale-core`, `ale-gui`, `ale-cli`, and `ale-modeld`.
 
 Start from that repository's README.
 
